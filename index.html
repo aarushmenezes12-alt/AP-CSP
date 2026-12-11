@@ -1,0 +1,130 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>index.html</title>
+
+<link href="style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+	<h1> Aarush Menezes's Website</h1>
+
+
+ 	<img src="https://i1.sndcdn.com/artworks-94hTMwuwOuVVuv5t-I6RLvg-t1080x1080.jpg">
+</body>
+</html>
+
+	<img 2 src="https://i1.sndcdn.com/avatars-Z8MjIfFPaA2QYdY6-HaKhRw-t240x240.jpg">
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aarush Menezes | Coral & White Edition</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <!-- Configure Custom Tailwind Colors & Fonts -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            coral: {
+              DEFAULT: '#FF7F50',
+              dark: '#E5673C',
+              light: '#FFA07A',
+              soft: '#FFF3EE'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-coral selection:text-white">
+
+  <!-- Fixed Horizontal Navigation Bar (Coral #FF7F50 & White #FFFFFF) -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-[#FF7F50]/95 backdrop-blur-md shadow-lg shadow-coral/20 transition-all duration-300">
+    <nav class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <!-- Brand / Monogram (Non-functional) -->
+      <a href="javascript:void(0)" class="flex items-center gap-2.5 group focus:outline-none">
+        <span class="w-9 h-9 rounded-xl bg-white text-[#FF7F50] font-display font-extrabold text-sm tracking-tighter flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+          AM
+        </span>
+        <span class="text-white font-display font-bold text-lg tracking-tight hidden sm:inline">
+          Aarush Menezes
+        </span>
+      </a>
+
+      <!-- Required Navigation Items: Home & My Projects (Non-functional) -->
+      <ul class="flex items-center gap-3 sm:gap-6">
+        <li>
+          <a href="javascript:void(0)" class="px-4 py-2 rounded-full text-sm font-semibold text-white hover:bg-white hover:text-[#FF7F50] transition-all duration-200 shadow-none hover:shadow-md">
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="javascript:void(0)" class="px-4 py-2 rounded-full text-sm font-semibold bg-white/15 text-white border border-white/30 hover:bg-white hover:text-[#FF7F50] transition-all duration-200 shadow-none hover:shadow-md">
+            My Projects
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content Wrapper (Full-viewport front page hero) -->
+  <main class="pt-16 min-h-screen flex flex-col justify-center bg-white relative overflow-hidden">
+    <!-- Subtle Decorative Background Glows -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#FF7F50]/12 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-amber-400/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <!-- Hero Section -->
+    <section id="home" class="w-full max-w-4xl mx-auto px-6 py-12 md:py-20 relative z-10 text-center">
+      <div class="space-y-6 flex flex-col items-center">
+        <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-slate-900 tracking-tight leading-[1.12]">
+          Crafting digital products with <span class="text-[#FF7F50]">bold energy.</span>
+        </h1>
+
+        <p class="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+          I design and engineer clean, intuitive web experiences that blend vibrant aesthetics with rock-solid front-end architecture.
+        </p>
+
+        <!-- CTA Buttons (Non-functional) -->
+        <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+          <a href="javascript:void(0)" class="px-7 py-3.5 rounded-full bg-[#FF7F50] hover:bg-[#E5673C] text-white font-semibold text-sm shadow-lg shadow-[#FF7F50]/30 hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200">
+            View My Work
+          </a>
+          <button type="button" class="px-7 py-3.5 rounded-full bg-white hover:bg-slate-100 text-slate-800 border border-slate-200 font-semibold text-sm shadow-sm hover:-translate-y-0.5 transition-all duration-200">
+            Get in Touch
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Global Interaction Blocker: Ensures no buttons or links trigger any action -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('a, button').forEach((element) => {
+        element.addEventListener('click', (event) => {
+          event.preventDefault();
+          event.stopPropagation();
+        });
+      });
+    });
+  </script>
+</body>
+</html>
